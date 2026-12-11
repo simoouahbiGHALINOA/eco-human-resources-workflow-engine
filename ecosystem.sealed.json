@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-human-resources-workflow-engine",
+  "iv": "FL5yYNcCYrFJelJE",
+  "authTag": "d9aEncyKJpvqvQ8mSUzMSA",
+  "ciphertext": "K83zgHZCDRppqwqj_tf6mxCTOhbbzIeDgdYaPVIXhMgmzcXcnFhiYYxgGfRbrNzUFJ3UJzzdEwh_F8xpVLw74lRjh0-GFX0joSCwEAmFMVa2XtxuT-heRrUos--N7QX-fcj1wf4YZF4A-Zyc2oJynd-eBYIqeS_wlCo8jQLfcseSdmVYtm7_rQdwOwJ2IcNpq6si1aWy4WnR_4T_Bg_GKJRhQqZ3UBReFxifk-_6D1E9SjOTdCkWTUdrq-Vbbz24IwgAPMIM7nbDxyO2cA80vdZ_q3VE4ppyvwYHQeg8vnH9cEfsnRus3d8B6mlZUsO1uv25ypSYrJR1-5RYI4QLhnj8EYMB08Ub0Pt9bQUtcXaA1zPJ4pZZ06r1kn4kIf8ThT3f1ET-FVUEdd9H48M-H5ARXcB549ZzGRFii-RhcgxAPe9PZVgwX4Zz8imEPCDqmVpb2Py2ihvueFlzH_6uvC5vmTsTI7wAroqRyAww9ikGn8uMqcD8DqcX82fXWHqx1RQcWY-vkRjxoozlRt5K6QX7_rrRDzyB7VPIQtJxC3ibzlOpiiv-uvu0yBSqBJJTyF36IHwLHaFUKnrr2ts1QLH3bU43-Becc9AYXyq0jzFidgQdYtxqlftPS88SDr-DLU5VsFKQC0Om7tWVK7e0Yu8FZu2H-0hyWWoDhQDoO0_03XxEh6ScYMd8-q5J8a61KlH2rZV-LwjG0uZZ02qIMOSCHzRuvTtM2qiJINpqFXwthtm3YZ4Gyl4TdDmbnXA8is2lJoHCHh0pXJDn8tyWlOnoJCDpfkb1qDPxgw0fLA",
+  "encryptedAt": "2026-12-11T08:36:51.107Z"
+}
